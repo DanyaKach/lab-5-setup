@@ -1,0 +1,2 @@
+vercel_api_token= "vcp_3Mwdavp97No3GtzD7nAdXtpC9HLIKDadosQBqyIm0uzvA5ocTZ1OFxei"
+student_id="danya"
